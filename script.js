@@ -1,0 +1,1 @@
+const end=Date.now()+5*24*60*60*1000;setInterval(()=>{let d=end-Date.now();if(d<0)d=0;let s=Math.floor(d/1000),D=Math.floor(s/86400);s%=86400;let H=Math.floor(s/3600);s%=3600;let M=Math.floor(s/60);let S=s%60;document.getElementById("countdown").textContent=`${D}d ${H}h ${M}m ${S}s`;},1000);
